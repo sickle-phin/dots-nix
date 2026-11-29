@@ -117,8 +117,6 @@ in
         {
           file = "/etc/machine-id";
           inInitrd = true;
-          how = "symlink";
-          configureParent = true;
         }
       ];
 
@@ -328,16 +326,6 @@ in
         };
 
       suppressedSystemUnits = [ "systemd-machine-id-commit.service" ];
-      services.systemd-machine-id-commit = {
-        unitConfig.ConditionPathIsMountPoint = [
-          ""
-          "/persistent/etc/machine-id"
-        ];
-        serviceConfig.ExecStart = [
-          ""
-          "systemd-machine-id-setup --commit --root /persistent"
-        ];
-      };
     };
   };
 }

@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795893813,
-        "narHash": "sha256-tKmiWK4oapuQPbqmylUpGwxW1IlsrhMN1/HsBQnodCE=",
+        "lastModified": 1795904541,
+        "narHash": "sha256-3iFBpB/h7JkJDQFUPHerNBmOU0VwgdZJ8qPbQNCr+ek=",
         "owner": "duxlabs-dev",
         "repo": "dux-calendar",
-        "rev": "5972cd751aaeea2fd7eb2e8cc2fd95f850ce08d2",
+        "rev": "5c8db5785649405f038a79bd5634be3ac187e838",
         "type": "github"
       },
       "original": {
@@ -257,10 +257,10 @@
     "mysecrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1754637177,
-        "narHash": "sha256-BKHIYYxgrta52Qts8qD1ZAMiUoQVrCE9aID5iuYAesc=",
+        "lastModified": 1795909032,
+        "narHash": "sha256-5ULgCJrSwRJvrZNz/J3+HoZbUx1bn7zy5O2oP1ILjyY=",
         "ref": "refs/heads/main",
-        "rev": "811cbd39710570c3c5a273ab5b6c5c0a5254bb9e",
+        "rev": "ee5f8d43068e0ce28af27df5bc16da428446e969",
         "shallow": true,
         "type": "git",
         "url": "ssh://git@github.com/sickle-phin/secrets-nix.git"

@@ -35,19 +35,7 @@ in
   };
 
   programs = {
-    bat = {
-      enable = true;
-      themes = {
-        "Catppuccin Latte".src = pkgs.fetchurl {
-          url = "https://github.com/catppuccin/bat/blob/main/themes/Catppuccin%20Latte.tmTheme";
-          sha256 = "sha256-8fm+zCL5HJykuknBh36MxFCCwji2kTNGjwAtZ3Usd94=";
-        };
-        "Catppuccin Mocha".src = pkgs.fetchurl {
-          url = "https://github.com/catppuccin/bat/blob/main/themes/Catppuccin%20Mocha.tmTheme";
-          sha256 = "sha256-Rj7bB/PCaC/r0y+Nh62yI+Jg1O0WDm88E+DrsaDZj6o=";
-        };
-      };
-    };
+    bat.enable = true;
 
     btop = {
       enable = true;
