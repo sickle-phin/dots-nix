@@ -1,6 +1,7 @@
 {
   config,
   inputs,
+  lib,
   ...
 }:
 {
@@ -15,12 +16,10 @@
       else
         [ "/etc/ssh/ssh_host_ed25519_key" ];
 
-    secrets = {
-      "login-password" = {
-        file = "${inputs.mysecrets}/login-password.age";
-        mode = "0000";
-        owner = "root";
-      };
+    secrets.login-password = lib.mkIf (!config.myOptions.test.enable) {
+      file = ./login-password.age;
+      mode = "0000";
+      owner = "root";
     };
   };
 }

@@ -63,19 +63,9 @@
       flake = false;
     };
 
-    mysecrets = {
-      url = "git+ssh://git@github.com/sickle-phin/secrets-nix.git?shallow=1";
-      flake = false;
-    };
-
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    wallpaper = {
-      url = "git+ssh://git@github.com/sickle-phin/wallpaper.git";
-      flake = false;
     };
   };
 

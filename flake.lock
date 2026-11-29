@@ -254,23 +254,6 @@
         "type": "github"
       }
     },
-    "mysecrets": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795909032,
-        "narHash": "sha256-5ULgCJrSwRJvrZNz/J3+HoZbUx1bn7zy5O2oP1ILjyY=",
-        "ref": "refs/heads/main",
-        "rev": "ee5f8d43068e0ce28af27df5bc16da428446e969",
-        "shallow": true,
-        "type": "git",
-        "url": "ssh://git@github.com/sickle-phin/secrets-nix.git"
-      },
-      "original": {
-        "shallow": true,
-        "type": "git",
-        "url": "ssh://git@github.com/sickle-phin/secrets-nix.git"
-      }
-    },
     "nix-hazkey": {
       "inputs": {
         "home-manager": [
@@ -353,28 +336,10 @@
         "git-hooks-nix": "git-hooks-nix",
         "home-manager": "home-manager",
         "matugen-themes": "matugen-themes",
-        "mysecrets": "mysecrets",
         "nix-hazkey": "nix-hazkey",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
-        "preservation": "preservation",
-        "wallpaper": "wallpaper"
-      }
-    },
-    "wallpaper": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1771687285,
-        "narHash": "sha256-+TpSnX1RTUuiEVkugFkcTsjfDq62g3DzRXO7aoPLgOA=",
-        "ref": "refs/heads/main",
-        "rev": "a238210f7c0a1a4dddcc73bd1092dcf11a9b4977",
-        "revCount": 4,
-        "type": "git",
-        "url": "ssh://git@github.com/sickle-phin/wallpaper.git"
-      },
-      "original": {
-        "type": "git",
-        "url": "ssh://git@github.com/sickle-phin/wallpaper.git"
+        "preservation": "preservation"
       }
     }
   },

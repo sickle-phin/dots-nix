@@ -603,6 +603,26 @@ in
     };
     stateFile."dms/default-session.json".source =
       let
+        wallpaperDirectory = "${config.home.homeDirectory}/Pictures/Wallpapers";
+        wallpaper = "${wallpaperDirectory}/sickle.jpg";
+        portraitWallpapers = builtins.listToAttrs (
+          map
+            (monitor: {
+              name = monitor.output;
+              value = "${wallpaperDirectory}/virt_dolphin.jpg";
+            })
+            (
+              builtins.filter (
+                monitor:
+                builtins.elem monitor.transform [
+                  1
+                  3
+                  5
+                  7
+                ]
+              ) osConfig.myOptions.monitors
+            )
+        );
         backlight =
           if (osConfig.myOptions.gpu.vendor == "intel") then
             "intel_backlight"
@@ -612,13 +632,14 @@ in
             "amdgpu_bl1";
       in
       jsonFormat.generate "default-session.json" {
-        wallpaperPath = "${config.xdg.userDirs.pictures}/Wallpapers/sickle.jpg";
+        wallpaperPath = wallpaper;
         monitorWallpapers = {
-          eDP-1 = "${config.xdg.userDirs.pictures}/Wallpapers/sickle.jpg";
-          DP-1 = "${config.xdg.userDirs.pictures}/Wallpapers/sickle.jpg";
-          DP-2 = "${config.xdg.userDirs.pictures}/Wallpapers/virt_dolphin.jpg";
-          HDMI-A-1 = "${config.xdg.userDirs.pictures}/Wallpapers/sickle.jpg";
-        };
+          eDP-1 = wallpaper;
+          DP-1 = wallpaper;
+          DP-2 = wallpaper;
+          HDMI-A-1 = wallpaper;
+        }
+        // portraitWallpapers;
         perMonitorWallpaper = true;
         brightnessExponentialDevices."backlight:${backlight}" = true;
         nightModeEnabled = osConfig.myOptions.isLaptop;

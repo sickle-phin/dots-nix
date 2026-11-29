@@ -1,6 +1,5 @@
 {
   config,
-  inputs,
   osConfig,
   username,
   ...
@@ -17,10 +16,8 @@
       fi
     '';
     file = {
-      "Pictures/Wallpapers" = {
-        source = "${inputs.wallpaper}/wallpapers";
-        recursive = true;
-      };
+      "Pictures/Wallpapers/sickle.jpg".source = ../img/sickle.jpg;
+      "Pictures/Wallpapers/virt_dolphin.jpg".source = ../img/virt_dolphin.jpg;
       "Pictures/Wallpapers/wall0.png".source =
         "${config.wayland.windowManager.hyprland.package}/share/hypr/wall0.png";
       "Pictures/Wallpapers/wall1.png".source =
