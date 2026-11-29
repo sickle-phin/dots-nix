@@ -59,6 +59,8 @@ in
       };
     };
 
+    codex.enable = true;
+
     delta = {
       enable = true;
       options = {

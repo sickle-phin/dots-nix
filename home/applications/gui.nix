@@ -76,7 +76,6 @@
         '';
       };
     };
-    vscode.enable = true;
   };
 
   specialisation = {
