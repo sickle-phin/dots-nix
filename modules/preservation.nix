@@ -163,8 +163,6 @@ in
             mode = "0700";
           }
           ".steam"
-          ".vscode"
-          ".vscode-shared"
 
           ".cache/bat"
           {
@@ -208,7 +206,6 @@ in
           ".config/bat"
           ".config/btop/themes"
           ".config/cava"
-          ".config/Code"
           ".config/dconf"
           ".config/Deskflow"
           ".config/dgop"
