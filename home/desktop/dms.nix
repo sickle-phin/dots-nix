@@ -345,10 +345,19 @@ in
             ];
             rightWidgets = [
               "privacyIndicator"
-              "systemTray"
-              "battery"
-              "controlCenterButton"
               "nixMonitor"
+              "systemTray"
+              {
+                id = "battery";
+                enabled = true;
+                batteryStyle = "ring";
+              }
+              {
+                id = "controlCenterButton";
+                enabled = true;
+                showAudioPercent = true;
+                showScreenSharingIcon = false;
+              }
               "powerMenuButton"
             ];
             spacing = 2;
@@ -375,6 +384,7 @@ in
             popupGapsManual = 4;
             clickThrough = true;
             followInterfaceStyle = false;
+            batteryColorMode = "level";
           }
           {
             id = "sub";
@@ -426,7 +436,12 @@ in
             rightWidgets = [
               "privacyIndicator"
               "battery"
-              "controlCenterButton"
+              {
+                id = "controlCenterButton";
+                enabled = true;
+                showAudioPercent = true;
+                showScreenSharingIcon = false;
+              }
               "powerMenuButton"
             ];
             spacing = 2;
@@ -453,6 +468,7 @@ in
             popupGapsManual = 4;
             clickThrough = true;
             followInterfaceStyle = false;
+            batteryColorMode = "level";
           }
         ];
         desktopWidgetInstances =

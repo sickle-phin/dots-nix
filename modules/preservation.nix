@@ -221,7 +221,6 @@ in
           ".config/gtk-4.0"
           ".config/hypr/dms"
           ".config/imv"
-          ".config/Kvantum/matugen"
           ".config/libreoffice"
           ".config/mozilla"
           ".config/nvim"

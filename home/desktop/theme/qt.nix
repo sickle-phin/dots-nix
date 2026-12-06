@@ -18,8 +18,6 @@ in
   home = {
     packages = [
       pkgs.qtengine
-      pkgs.kdePackages.qtstyleplugin-kvantum
-      pkgs.libsForQt5.qtstyleplugin-kvantum
     ];
     sessionVariables = {
       QT_QPA_PLATFORM = "wayland;xcb";
@@ -39,7 +37,7 @@ in
       theme = {
         colorScheme = "${config.xdg.dataHome}/color-schemes/DankMatugen.colors";
         iconTheme = "Papirus-Dark";
-        style = "kvantum";
+        style = "DankMatugen";
         font = {
           family = "Noto Sans CJK JP";
           size = 9;

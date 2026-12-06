@@ -37,14 +37,6 @@
       input_path = '${inputs.matugen-themes}/templates/firefox-colors.css'
       output_path = '${config.xdg.configHome}/mozilla/firefox/default/chrome/colors.css'
 
-      [templates.kvantum_kvconfig]
-      input_path = '${inputs.matugen-themes}/templates/kvantum-colors.kvconfig'
-      output_path = '${config.xdg.configHome}/Kvantum/matugen/matugen.kvconfig'
-
-      [templates.kvantum_svg]
-      input_path = '${inputs.matugen-themes}/templates/kvantum-colors.svg'
-      output_path = '${config.xdg.configHome}/Kvantum/matugen/matugen.svg'
-
       [templates.imv]
       input_path = '${config.xdg.configHome}/matugen/templates/imv.ini'
       output_path = '${config.xdg.configHome}/imv/config'
