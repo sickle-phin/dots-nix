@@ -289,6 +289,7 @@ in
         notificationFocusedMonitor = true;
         osdAlwaysShowValue = true;
         osdPowerProfileEnabled = true;
+        osdInputMethodEnabled = false;
         powerActionConfirm = false;
         powerMenuActions = [
           "lock"
