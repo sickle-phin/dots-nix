@@ -29,10 +29,6 @@
       input_path = '${config.xdg.configHome}/matugen/templates/fcitx5-panel.svg'
       output_path = '${config.xdg.dataHome}/fcitx5/themes/matugen/panel.svg'
 
-      [templates.fuzzel]
-      input_path = '${config.xdg.configHome}/matugen/templates/fuzzel.ini'
-      output_path = '${config.xdg.cacheHome}/dms/fuzzel-theme.ini'
-
       [templates.firefox]
       input_path = '${inputs.matugen-themes}/templates/firefox-colors.css'
       output_path = '${config.xdg.configHome}/mozilla/firefox/default/chrome/colors.css'
@@ -147,21 +143,6 @@
       <svg width="39" height="39" version="1.1" xmlns="http://www.w3.org/2000/svg">
         <rect width="39" height="39" rx="8" fill="{{colors.background.default.hex}}dd"/>
       </svg>
-    '';
-
-    "matugen/templates/fuzzel.ini".text = ''
-      [colors]
-      background={{colors.background.default.hex_stripped}}dd
-      text={{colors.on_surface.default.hex_stripped}}ff
-      prompt={{colors.secondary.default.hex_stripped}}ff
-      placeholder={{colors.tertiary.default.hex_stripped}}ff
-      input={{colors.primary.default.hex_stripped}}ff
-      match={{colors.tertiary.default.hex_stripped}}ff
-      selection={{colors.primary.default.hex_stripped}}ff
-      selection-text={{colors.on_primary.default.hex_stripped}}ff
-      selection-match={{colors.error.default.hex}}ff
-      counter={{colors.secondary.default.hex_stripped}}ff
-      border={{colors.primary.default.hex_stripped}}ff
     '';
 
     "matugen/templates/imv.ini".text = ''

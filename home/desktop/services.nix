@@ -93,5 +93,19 @@ in
       "easyeffects/output/Bass Enhancing + Perfect EQ - Low Latency.json".source =
         "${inputs.easyeffects-presets}/Bass Enhancing + Perfect EQ - Low Latency.json";
     };
+
+    desktopEntries."uuctl" = {
+      name = "uuctl";
+      genericName = "User unit manager";
+      comment = "Select and perform actions on user systemd units";
+      exec = "uuctl dms dmenu -p uuctl";
+      icon = "applications-system";
+      terminal = false;
+      type = "Application";
+      categories = [
+        "Utility"
+        "Settings"
+      ];
+    };
   };
 }
