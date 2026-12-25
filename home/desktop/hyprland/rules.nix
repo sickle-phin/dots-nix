@@ -126,12 +126,7 @@ in
         mode = "allow";
       }
       {
-        binary = "${escapeRegex (getExe config.programs.dank-material-shell.package)}";
-        type = "screencopy";
-        mode = "allow";
-      }
-      {
-        binary = "${getExe' config.programs.dank-material-shell.duxQtBase.package ".quickshell-wrapped"}";
+        binary = "${config.programs.dank-material-shell.package}/libexec/dms";
         type = "screencopy";
         mode = "allow";
       }
