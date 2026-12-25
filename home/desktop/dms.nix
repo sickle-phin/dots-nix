@@ -43,7 +43,7 @@ in
     dank-material-shell = {
       enable = true;
       package = pkgs.dux-shell;
-      duxQtBase.package = pkgs.quickshell;
+      duxQtRuntime.package = pkgs.dux-qt-runtime;
       systemd.enable = true;
       enableCalendarEvents = false;
       plugins = {

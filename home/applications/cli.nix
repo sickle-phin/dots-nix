@@ -30,7 +30,7 @@ in
       zip
       unzip
       p7zip
-      unar
+      # unar
       ;
   };
 
