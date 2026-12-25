@@ -60,10 +60,6 @@ in
         stay_focused = true;
       }
       {
-        match.class = "^(rpg_rt.exe)$";
-        float = true;
-      }
-      {
         match.class = "^(Slack)$";
         opacity = "0.97 0.97 1.0";
       }
