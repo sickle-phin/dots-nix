@@ -7,9 +7,7 @@
 }:
 let
   inherit (lib.lists) optionals;
-  inherit (lib.meta) getExe getExe';
   inherit (lib.modules) mkIf;
-  inherit (lib.strings) escapeRegex;
 in
 {
   wayland.windowManager.hyprland.settings = {
